@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - The `relational` + `document` composite kind -- a thin delegate, not a fused executor: `Scry.Reldoc.parse/1`/`Scry.Reldoc.Executor.run/3` both call straight through to `Scry.Document.parse/1`/`Scry.Document.Executor.run/3`. `relational` is a degenerate kind (no EP1/EP2 grammar/execution vocabulary of its own).
